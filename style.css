@@ -1,0 +1,176 @@
+
+/* STYLE GENERAL */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef1f5;
+    color: #263445;
+    margin: 0;
+}
+
+/* EN-TETE */
+header {
+    background-color: #102a43;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #f4c95d;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f4c95d;
+}
+
+/* BOUTONS */
+button {
+    background-color: #174a70;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #f4c95d;
+    color: #102a43;
+}
+
+/* SECTIONS */
+section {
+    background-color: #ffffff;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(16, 42, 67, 0.12);
+}
+
+section h2 {
+    color: #102a43;
+    border-bottom: 2px solid #d6a83b;
+    padding-bottom: 8px;
+}
+
+/* CARTES DES SERVICES */
+.cartes {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.carte {
+    background-color: #183b56;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1;
+    min-width: 200px;
+    transition: 0.3s;
+}
+
+.carte h3 {
+    color: #f4c95d;
+}
+
+/* GALERIE */
+.galerie {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.galerie div {
+    flex: 1;
+    min-width: 200px;
+}
+
+.galerie img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.galerie img:hover {
+    transform: scale(1.04);
+    filter: brightness(0.85);
+}
+
+/* FORMULAIRE */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #b8c4d0;
+    border-radius: 5px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #174a70;
+    box-shadow: 0 0 5px rgba(23, 74, 112, 0.3);
+}
+
+/* PIED DE PAGE */
+footer {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 20px;
+}
+
+/* MENU */
+#menu {
+    background-color: #183b56;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+#menu a {
+    color: white;
+    text-decoration: none;
+}
+
+#menu a:hover {
+    color: #f4c95d;
+}
+
+/* RESPONSIVE : TELEPHONES */
+@media screen and (max-width: 600px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    section {
+        margin: 12px;
+        padding: 18px;
+    }
+
+    .cartes {
+        flex-direction: column;
+    }
+
+    .galerie {
+        flex-direction: column;
+    }
+}

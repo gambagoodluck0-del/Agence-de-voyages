@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Agence de voyages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Agence de voyages</h1>
+
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#services">Services</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button onclick="toggleMenu()">Menu</button>
+
+    <ul id="menu" style="display:none;">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</header>
+
+<section id="accueil">
+    <h2 id="message">Bienvenue</h2>
+
+    <p>
+        Voyagez en toute sérénité grâce à nos services de transport,
+        de tourisme et d’organisation de voyages.
+    </p>
+
+    <button onclick="changerTexte()">Changer le texte</button>
+</section>
+
+<section id="apropos">
+    <h2>À propos</h2>
+    <p>
+        Notre agence de voyage vous accompagne dans la réalisation
+        de vos projets de voyage. Nous proposons des services adaptés
+        à vos besoins pour vous garantir des déplacements confortables,
+        des séjours agréables et des expériences inoubliables.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Services</h2>
+
+    <div class="cartes">
+
+        <div class="carte">
+            <h3>Organisation de voyages</h3>
+            <p>Nous organisons vos voyages selon vos besoins et votre budget.</p>
+        </div>
+
+        <div class="carte">
+            <h3>Réservations de billets</h3>
+            <p>Nous facilitons la réservation de vos billets d’avion et de transport.</p>
+        </div>
+
+        <div class="carte">
+            <h3>Séjours touristiques</h3>
+            <p>Découvrez de nouvelles destinations grâce à nos offres de séjours touristiques.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="galerie">
+    <h2>Galerie</h2>
+
+    <div class="galerie">
+        <div><img src="air.jpg" alt="Destination touristique"></div>
+        <div><img src="ocean.jpg" alt="Séjour touristique"></div>
+        <div><img src="jet.jpg" alt="Paysage touristique"></div>
+        <div><img src="ciel.jpg" alt="Voyage en avion"></div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <form onsubmit="return validerFormulaire()">
+        <input type="text" id="nomChamp" placeholder="Votre nom">
+        <input type="email" id="emailChamp" placeholder="Votre e-mail">
+
+        <button type="submit">Envoyer</button>
+
+        <p id="messageErreur" style="color:red;"></p>
+    </form>
+</section>
+
+<footer>
+    © 2026 Agence de voyages
+</footer>
+
+<!-- JavaScript intégré -->
+<script src="script.js"></script>
+
+</body>
+</html>
